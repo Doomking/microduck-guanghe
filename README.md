@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-> **Fork 说明**：本仓库（`microduck-guanghe`，分支 `microduck-replica-fork`）是 [Doomking/microduck-replica](https://github.com/Doomking/microduck-replica) 的个人 fork，上游主线为 [fanhao375/microduck-replica](https://github.com/fanhao375/microduck-replica)（fork 基线 `d6154cd`）。原 Microduck-kissqy 相关内容已自本分支移除，fork 记录见 [NOTICE.md](NOTICE.md)。以下内容与上游一致。
+> **Fork 说明**：本仓库（`microduck-guanghe`，分支 `microduck-replica-fork`）是 [Doomking/microduck-replica](https://github.com/Doomking/microduck-replica) 的个人 fork，上游主线为 [fanhao375/microduck-replica](https://github.com/fanhao375/microduck-replica)，已同步至上游最新 `e56ddbd`（2026-12-03，含 2026.12.2 / 2026.12.3 发布）。原 Microduck-kissqy 相关内容已自本分支移除，fork 记录见 [NOTICE.md](NOTICE.md)。以下内容与上游一致。
 
 基于 [Pollen Robotics Microduck](https://pollen-robotics.com/microduck/) 的第三方整机复刻项目，提供从采购、打印、装配到标定、控制和训练的资料。
 
@@ -69,9 +69,9 @@
 下面是**鸭子复刻群 17**的二维码（微信群满 200 人后无法扫码加入）。
 
 <div align="center">
-  <img src="assets/wechat-group-17.png" alt="鸭子复刻群 17 微信二维码" width="280">
+  <img src="assets/wechat-group-17-20261201.png" alt="鸭子复刻群 17 微信二维码" width="280">
   <br>
-  <sub><b>鸭子复刻群 17 · 二维码在 2026-12-01 前有效</b>（微信群码 7 天自动失效）<br>
+  <sub><b>鸭子复刻群 17 · 二维码在 2026-12-08 前有效</b>（微信群码 7 天自动失效）<br>
   过期了请开个 <a href="https://github.com/fanhao375/microduck-replica/issues">issue</a> 说一声，我会换上新的</sub>
 </div>
 
@@ -135,7 +135,7 @@
 <!-- 首页各保留一行当前软件和烧卡镜像，完整版本说明按日期倒序写入历史更新。 -->
 | 日期 | ZERO 3W 版本 | 用途 |
 |---|---|---|
-| 2026-11-25 | [正式软件 2026.11.25](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.25) | 已有卡在 Studio 里检查更新。新增「动作」页（点播放、换手柄键、导入别人训练的动作），可选外接麦克风。[动作广场](https://fanhao375.github.io/microduck-replica/motion-plaza/) |
+| 2026-12-03 | [正式软件 2026.12.3](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3) | 已有卡在 Studio 里检查更新。新增追激光：鸭子的头和腿跟着地上的红色激光点走，需要摄像头，并在「设置 → 配套驱动更新」里另装新版主程序、手柄和摄像头程序（可选，装完可恢复旧的，**没有在真鸭子上验证过**）。不装新驱动照常使用。还停在 2026.11.27 到 2026.12.1 的卡，先按 [2026.12.2 的说明](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.2) 手动处理一次。[动作广场](https://fanhao375.github.io/microduck-replica/motion-plaza/) |
 | 2026-11-04 | [烧卡镜像 20261104](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-replica-image-20261104) | 给新 SD 卡安装系统。发布页列出当前预装的软件版本和镜像校验值。[烧录说明](docs/更新说明-20261104.md) |
 
 <details>
