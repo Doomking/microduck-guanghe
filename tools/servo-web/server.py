@@ -1340,7 +1340,9 @@ def read_states_with_imu(ids, service):
                          len(result[1]) == imu_bus.DXL2_BLOCK_LEN else None)
         return BUS.states(servo_ids) if servo_ids else {}
 
-    ids_sent = ([imu_bus.IMU_ID] if with_imu else []) + servo_ids
+    # 200 排最后。新鸭子实测（2026-12-02，/tmp/imu_wire.py 抓包）：小板应答时序跟舵机不同，
+    # 排第一时它自己的帧 ok、但紧随其后的 #20 被撞掉（0/12）；排最后 16 台全 ok，总耗时不变。
+    ids_sent = servo_ids + ([imu_bus.IMU_ID] if with_imu else [])
     got = BUS.sync_read(ids_sent, imu_bus.BLOCK_ADDR, imu_bus.BLOCK_LEN) if ids_sent else {}
     st = {sid: (feetech.FeetechBus._decode_state(*got[sid]) if got.get(sid) else None) for sid in servo_ids}
     v = got.get(imu_bus.IMU_ID)
