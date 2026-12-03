@@ -1,84 +1,111 @@
-Microduck-kissqy — 分项许可索引 / Mixed-License Index
+本仓库采用双许可证 / This repository is dual-licensed
+=====================================================
 
-本仓库采用分项许可。本文件是许可范围与来源的索引，不是将整个仓库统一
-改用某一种许可证，也不为任何第三方内容授予新权利。源码或设计资料公开，
-不代表所有内容均可不受限制地商用。
+1. Apache License 2.0 —— 本项目原创的代码与工具
+   Apache License 2.0 — original code and tooling by this project
 
-1. 作者原创软件、工具与发布资料
+     scripts/              渲染、导出、孔位分析脚本 / rendering, export, hole-analysis scripts
+     tools/                零依赖 STL 查看器 / zero-dependency STL viewer
+     software/studio/      Microduck Studio 网页中控的代码（第三方库和 3D 网格除外，见下）
+                           Microduck Studio web console code (except vendored
+                           third-party libraries and the 3D mesh, see below)
+     software/image/       复刻镜像的构建脚本和开机脚本 / replica image build and boot scripts
+     software/updater/     签名软件包、网页升级协调与引导工具 / signed software update tooling
+     software/duck-echo/   本地语音与音频互动代码 / local voice and audio interaction code
+     docs/motion-plaza/
+                           动作广场网站的代码（预览图、视频和收录的第三方模型除外，见下）
+                           Motion plaza website code (except the preview images,
+                           videos and the third-party model, see below)
 
-   对作者拥有并有权单独授权的原创部分，适用范围见：
-   microduck-hd1910/LICENSE
+   Apache-2.0 全文 / full text: https://www.apache.org/licenses/LICENSE-2.0
 
-   其中列明的个人非商业许可正文见：
-   microduck-hd1910/LICENSES/Personal-NonCommercial.txt
 
-   该子目录中原固件、上游代码及明确排除的资源不因此改用个人非商业许可。
+2. CC BY-NC-SA 4.0 —— 上游 3D 模型的衍生作品，以及本项目的文档
+   CC BY-NC-SA 4.0 — derivative works of the upstream 3D models, and this
+   project's documentation
 
-   根目录 docs/ 在线演示、装配与复刻指南界面，以及 scripts/ 工具中的作者
-   原创且有权单独许可的部分，适用上述个人非商业条款；同源中控代码沿用
-   其对应范围。第三方依赖、几何、参考配置及此前已有明确许可的内容除外，
-   不撤回已有效授予的 Apache、MIT 或其他许可。
+     assembly-drawings/    渲染图与爆炸图（由上游 MJCF + STL 生成）
+                           renders and exploded views, generated from upstream MJCF + STL
+     software/training/ 内的 3D 网格 / 3D meshes in software/training/
+                           保留的上游仿真几何 / retained upstream simulation geometry
+     tools/servo-web/model/
+                           网页显示模型 / web visualization geometry
+     software/studio/web/model/
+                           Studio 网页里的 3D 鸭子 / 3D duck in the Studio web console
+     docs/motion-plaza/ 的预览图和视频 / preview images and videos in docs/motion-plaza/
+                           用上面那只 3D 鸭子渲染的仿真回放，以及两张实拍小图
+                           simulation replays rendered with that 3D duck, plus two build photos
+     cad/, print/ 的历史 STL / historical STLs in cad/ and print/
+                           旧模型已于 2026-09-28 移除，Git 历史中的衍生作品许可不变
+                           removed on 2026-09-28; their licence in Git history is unchanged
+     docs/hole_analysis.json
+                           由上游 STL 计算得出的孔位数据
+                           hole geometry computed from upstream STLs
+     *.md, docs/*.md       全部文档与逆向分析文本（docs/motion-plaza/ 的网页代码除外，见上）
+                           all documentation and reverse-engineering text
+     build-log/, assets/   实物照片与图片素材，由本项目参与者拍摄并授权
+                           build photos and image assets, shot by and licensed
+                           from project participants
 
-   软件逐项范围、FT6 固件、发布包及商用说明：
-   microduck-hd1910/docs/SOFTWARE-MODEL-RIGHTS.md
+   这些内容中，几何部分是 Pollen Robotics 的 Microduck 3D 模型（CC BY-NC-SA）
+   的衍生作品，依据 ShareAlike 条款必须沿用相同许可证；文档部分由本项目主动
+   采用同一许可证，以保持整体一致。
 
-   HD1910 自训模型的权重、来源与既有授权须逐模型确认，不能以训练引擎
-   或打包目录的软件许可概括所有权重；模型清单与依据见：
-   microduck-hd1910/docs/MODEL-PROVENANCE.md
+   The geometry here is derivative of Pollen Robotics' Microduck 3D models
+   (CC BY-NC-SA) and must carry the same licence under ShareAlike. The
+   documentation adopts the same licence by choice, for consistency.
 
-2. 作者原创 HAT／IMU 硬件设计资料
+   CC BY-NC-SA 4.0 全文 / full text:
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-   对作者拥有并有权单独授权的原创电路设计、PCB 布局及原创制作资料，
-   适用范围与个人非商业许可说明见：
-   hardware/LICENSE
 
-   这不表示 hardware/ 中全部内容或所有三维打印文件均属作者原创。
+说明 / Notes
+------------
 
-3. 官方与其他第三方内容
+- assets/hw/ 中的两张官方板卡图片保留原许可，不受上述 CC BY-NC-SA 覆盖：
+  radxa-zero3w-official.webp 为 Radxa 的 CC BY 4.0 图片；
+  rpi-robot-hat-official.png 为 Pollen Robotics 的 Apache-2.0 图片。
+  These two official board images keep their original licences rather than
+  this project's CC BY-NC-SA. Sources and attribution:
+  assets/hw/official-board-images.md; HAT licence: assets/hw/RPI-Robot-HAT-LICENSE.txt.
 
-   - Pollen Robotics 的 Microduck 上游固件与官方训练软件中明确采用
-     Apache-2.0 的部分，继续按各自原许可证使用。
-   - 官方 microduck_rl 的 LICENSE-MODELS.md 将其指定目录中的 STL
-     以 CC BY-NC-SA 4.0 发布；具体范围按该来源文件列明的路径确认：
-     https://github.com/pollen-robotics/microduck_rl/blob/develop/LICENSE-MODELS.md
-   - 本仓库内官方模型、显示网格、社区改件及其他第三方资料，仍须按具体
-     文件来源、随附版权头与原许可分别确认。上述官方 STL 说明不意味着
-     本仓库全部模型、历史快照或社区打印件统一改用 CC BY-NC-SA 4.0。
-   - 其他驱动、依赖、素材及已有明确许可证的内容，继续适用原许可。
+- software/training/ 保留训练工程自己的许可证边界：代码、配置、参数、上游文档与
+  本目录新增文档采用 Apache-2.0（全文见 software/training/LICENSE），3D 模型和
+  网格保留上游 CC BY-NC-SA 声明。上面的文档 CC 许可不覆盖此目录的 Apache 文档。
+  software/training/ retains its own licensing: code, configuration, parameters,
+  upstream documentation and new documentation in that directory are Apache-2.0
+  (full text in software/training/LICENSE); 3D models and meshes retain the
+  upstream CC BY-NC-SA statement. The documentation licence above does not
+  override Apache-licensed documentation in that directory.
+  Fixed sources and attribution: software/training/UPSTREAM.md.
 
-   现有第三方归属索引见：
-   microduck-hd1910/docs/THIRD-PARTY.md
+- software/studio/web/vendor/（Preact、htm、three.js）和 software/studio/deps/（Python 包）
+  是原样收录的第三方软件，保留各自的许可证，许可证文件在原目录里。
+  Vendored third-party code in software/studio/web/vendor/ and software/studio/deps/
+  keeps its own licences; the licence files sit next to the code.
 
-4. 权利边界
+- docs/motion-plaza/motions/crouch/ 里的深蹲模型原样取自 Ley-WL/microduck-rl，
+  保留其 Apache-2.0 许可，许可全文和来源记录在 files/ 目录里。
+  The crouch model in docs/motion-plaza/motions/crouch/ is redistributed
+  unmodified from Ley-WL/microduck-rl under Apache-2.0; licence text and
+  provenance sit in its files/ directory.
 
-   路径仅帮助定位，不扩大作者拥有的权利。第三方许可和版权头优先适用于
-   相应内容；不得以本项目的原创部分声明缩减第三方许可，也不撤销此前
-   已有效授予的权利。申请商业授权应联系相应权利人，仓库维护者只能许可
-   其拥有并有权单独许可的部分。
+- 复刻镜像里带的走路和动作模型不在本仓库里，适用模型作者的个人非商业许可，见
+  software/image/overlay/usr/share/doc/microduck/模型说明.txt。
+  The walking and skill models shipped in the replica image are not in this
+  repository; they are under their author's personal non-commercial licence.
 
-   本项目应表述为“源码公开、分项许可；明确适用个人非商业条款的原创部分
-   限个人非商业使用，商业及组织用途须书面授权；其余内容按各自许可”，
-   不应表述为整个仓库统一采用 OSI 自由开源许可。
+- 规范名称是 CC BY-NC-SA 4.0。上游 README 写作「BY-SA-NC」，指的是同一个许可证。
+  The canonical name is CC BY-NC-SA 4.0; upstream writes it "BY-SA-NC" — same licence.
 
-English
+- 文档中引用的上游源码片段（注释、常量、寄存器定义）来自
+  pollen-robotics/microduck，遵循其 Apache-2.0 许可证，引用处均标注了文件路径。
+  Source excerpts quoted in the documentation come from pollen-robotics/microduck
+  under Apache-2.0, with file paths cited at each quotation.
 
-This is a mixed-license repository. This file is an index, not a new blanket
-license or a grant of rights in third-party material. The author's separately
-licensable original software is scoped by microduck-hd1910/LICENSE; original
-HAT/IMU design material is scoped by hardware/LICENSE. Personal non-commercial
-terms are in microduck-hd1910/LICENSES/Personal-NonCommercial.txt.
+- 非商业性使用：CC BY-NC-SA 禁止商业用途。本仓库仅供学习、研究与个人复刻。
+  Non-commercial: CC BY-NC-SA forbids commercial use. This repository is for
+  study, research and personal replication only.
 
-Separately licensable original web UI/build-guide code in root docs/ and tools
-in scripts/ use those personal non-commercial terms; shared console code follows
-its applicable scope. Third-party dependencies, geometry, reference configurations
-and previously expressly licensed content are excluded. See the bilingual
-SOFTWARE-MODEL-RIGHTS and MODEL-PROVENANCE guides in microduck-hd1910/docs/ for
-component and policy provenance; this index does not revoke existing grants.
-
-Upstream Apache-2.0 material retains that license. The official microduck_rl
-LICENSE-MODELS.md identifies particular STL directories under CC BY-NC-SA 4.0;
-that statement does not relicense every model, historical snapshot or community
-print file in this repository. Consult each source, copyright notice and
-original license. No third-party or previously validly granted rights are
-restricted or revoked. The maintainer can grant only rights they are entitled
-to license separately.
+完整署名与合规声明详见 NOTICE.md
+Full attribution and compliance statement: see NOTICE.md
